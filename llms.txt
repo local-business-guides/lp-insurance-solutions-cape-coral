@@ -16,6 +16,7 @@
 - Life insurance agency
 
 ## Guides
+- [Medicare Supplement Insurance Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-supplement-insurance-cape-coral/): Review Medicare Supplement Insurance Cape Coral options with help from a local agency. Call LP Insurance Solutions to discuss your coverage questions.
 - [Medicare Enrollment Cape Coral Guidance](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-enrollment-cape-coral/): Medicare Enrollment Cape Coral guidance from a local bilingual agency. Review next steps with LP Insurance Solutions in Cape Coral, then call today.
 - [Medicare Open Enrollment in Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-open-enrollment-cape-coral/): If you are asking, "medicare open enrollment in cape coral?" Medicare Open Enrollment runs from October 15 through December 7 each year.
 - [Medicare Advantage Plans Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-advantage-plans-cape-coral/): Compare Medicare Advantage Plans Cape Coral options with local guidance from LP Insurance Solutions. Call today to review your coverage and questions.
@@ -33,7 +34,6 @@
 - [Can I Insure a New Car in Cape Coral?](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/can-i-insure-a-new-car-in-cape-coral/): If you are asking, “can i insure a new car in cape coral?” the answer is yes.
 - [Top Rated Medicare Enrollment Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/top-rated-medicare-enrollment-cape-coral/): Top Rated Medicare Enrollment Cape Coral support from a local agency. Talk through your Medicare questions with LP Insurance Solutions today.
 - [Licensed Medicare Enrollment Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/licensed-medicare-enrollment-cape-coral/): Licensed Medicare Enrollment Cape Coral help from a local agency. Review your questions and possible next steps with LP Insurance Solutions by phone.
-- [Medicare Supplement Insurance Cape Coral](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-supplement-insurance-cape-coral/): Review Medicare Supplement Insurance Cape Coral options with help from a local agency. Call LP Insurance Solutions to discuss your coverage questions.
 - [Best Medicare Enrollment Cape Coral | LP Insurance](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/best-medicare-enrollment-cape-coral/): Explore Best Medicare Enrollment Cape Coral with local guidance from LP Insurance Solutions. Call today to discuss your coverage questions and next steps.
 - [Medicare Insurance Cape Coral Coverage Help](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-insurance-cape-coral/): Medicare Insurance Cape Coral help to review coverage, plan details, and questions with a local bilingual agency. Call LP Insurance Solutions today.
 - [Medicare Plan Comparison Cape Coral | LP Insurance](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/medicare-plan-comparison-cape-coral/): Medicare Plan Comparison Cape Coral helps you review plan details and personal needs. Call LP Insurance Solutions in Cape Coral to discuss options today.
@@ -58,4 +58,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/lp-insurance-solutions-cape-coral/news/rss.xml)
-- [Main resource site](https://lp-insurance-cape-coral.localwebsites.chatgpt.site)
+- [Main resource site](https://lp-insurance-solutions-cape-coral.localwebsites.chatgpt.site)
